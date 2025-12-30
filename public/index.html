@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceylon Cinnamon Industrial | Premium Spices</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">Cinnamon Industrial</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button onclick="toggleCart()" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items">
+            </div>
+        <div class="cart-footer">
+            <p>Total: <span id="cart-total">LKR 0.00</span></p>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Authentic Ceylon Cinnamon</h2>
+            <p>From the heart of Sri Lanka's finest plantations directly to your business.</p>
+            <a href="#products" class="btn">Explore All Grades</a>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <h2 class="section-title">Our Premium Grades</h2>
+        <p class="section-subtitle">We supply all major commercial grades of True Cinnamon (Cinnamomum verum).</p>
+        <div id="product-list" class="grid-container">
+            </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>For bulk orders and industrial inquiries.</p>
+                <p><i class="fas fa-map-marker-alt"></i> Ihalagoda, Amugoda, Galle, Sri Lanka.</p>
+                <p><i class="fas fa-phone"></i> +94 77 369 7453</p>
+                <p><i class="fas fa-envelope"></i> pabasararavihara2001@gmail.com</p>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Ceylon Cinnamon Industrial. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
